@@ -1,6 +1,6 @@
 {
  "_說明": "由 scripts/update_vocus.py 產生，請勿手動編輯。每篇方格子文章上次同步時的 lastPublishAt 與網站內文指紋。",
- "updatedAt": "2026-11-30T07:26:09+08:00",
+ "updatedAt": "2026-12-01T16:00:45+08:00",
  "articles": {
   "6333be5afd897800015af374": {
    "file": "6333be5afd897800015af374.md",
@@ -591,6 +591,11 @@
    "file": "6b013f99fd89780001c6e18a.md",
    "lastPublishAt": "2026-11-21T07:04:33.894Z",
    "bodyHash": "eb69e1698cd4"
+  },
+  "6b0e2e8cfd89780001162214": {
+   "file": "6b0e2e8cfd89780001162214.md",
+   "lastPublishAt": "2026-12-01T02:33:56.269Z",
+   "bodyHash": "46657ca7946f"
   }
  }
 }

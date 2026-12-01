@@ -1,6 +1,6 @@
 {
   "_說明": "由 scripts/fetch_youtube.py 每天自動產生，請勿手動編輯；要改播放清單請改 content/youtube.yml。",
-  "updated": "2026-11-30 07:26",
+  "updated": "2026-12-01 16:00",
   "channel": "https://www.youtube.com/@VickyMommy",
   "channelIntro": "串聯 AI 應用規劃師，分享適合媽媽與初學者的 AI 生活應用。親子生活、旅遊、育兒、手作和更多影片都在頻道裡！",
   "showPerPlaylist": 3,
@@ -12,6 +12,11 @@
       "intro": "iPAS 小聚、AI 活動與講座的現場紀錄。",
       "url": "https://www.youtube.com/playlist?list=PLTjEk5yqNjac",
       "videos": [
+        {
+          "id": "gzfphauY_pg",
+          "title": "【第二屆 AI 末日議會】「愛語包容」AI 聲音重建、藝人 AI 舞蹈演出，根本是高手雲集的 Threads 網友見面會！@AI思辨派對",
+          "published": "2026-11-30T10:08:43+00:00"
+        },
         {
           "id": "pMht9dwmOc0",
           "title": "【iPAS Talk】AI x 資安跨域人才沙龍 | AI 時代需要什麼人才？DIGITIMES、台大、微軟、遠傳 四大領域專家分享",
@@ -81,11 +86,6 @@
           "id": "jMmHmIjLuB4",
           "title": "【經濟部 AI 人才培育推動成果發表會】全職媽媽登上台北國際會議中心舞台的自學 AI 歷程 💕",
           "published": "2025-11-24T12:14:58+00:00"
-        },
-        {
-          "id": "Lu1ZLI9AAo0",
-          "title": "【 經濟部 AI 競賽優選】AI x 城市智慧節點—商模提案競賽 | 決賽現場實況 + 智慧桿參訪 + 5 分鐘簡報內容",
-          "published": "2025-11-22T12:10:40+00:00"
         }
       ]
     },
