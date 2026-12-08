@@ -1,11 +1,11 @@
 {
   "_說明": "由 scripts/check_sync.py 每天自動產生，請勿手動編輯。網站頁尾「最後同步」讀這個檔。",
-  "checkedAt": "2026-12-07T07:41:59+08:00",
+  "checkedAt": "2026-12-08T13:51:37+08:00",
   "ok": true,
   "articles": {
     "ok": true,
-    "vocus": 120,
-    "site": 120,
+    "vocus": 121,
+    "site": 121,
     "missing": [],
     "extra": [],
     "wrongCategory": [],
@@ -355,7 +355,7 @@
   },
   "youtube": {
     "ok": true,
-    "updated": "2026-12-07 07:41",
+    "updated": "2026-12-08 13:51",
     "playlists": 5,
     "errors": []
   }
