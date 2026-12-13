@@ -1,6 +1,6 @@
 {
   "_說明": "由 scripts/fetch_youtube.py 每天自動產生，請勿手動編輯；要改播放清單請改 content/youtube.yml。",
-  "updated": "2026-12-12 16:59",
+  "updated": "2026-12-13 15:09",
   "channel": "https://www.youtube.com/@VickyMommy",
   "channelIntro": "串聯 AI 應用規劃師，分享適合媽媽與初學者的 AI 生活應用。親子生活、旅遊、育兒、手作和更多影片都在頻道裡！",
   "showPerPlaylist": 3,
@@ -351,5 +351,11 @@
       ]
     }
   ],
-  "errors": []
+  "errors": [
+    "AI 活動 & 聚會（PLTjEk5yqNjac）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLTjEk5yqNjac；保留上次的 15 支",
+    "Vicky 專訪影片（PLJUkqYg4ZDUE）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLJUkqYg4ZDUE；保留上次的 2 支",
+    "《鑑賢思齊》– iPAS應用大現場（PLb-qrt1jdBmx81sk5YXYsIRo-YK6Vn2vx）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLb-qrt1jdBmx81sk5YXYsIRo-YK6Vn2vx；保留上次的 15 支",
+    "AI 應用交流分享會（PLb-qrt1jdBmwVdzX33Af17oitqQsMoNJY）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLb-qrt1jdBmwVdzX33Af17oitqQsMoNJY；保留上次的 13 支",
+    "AI 學習（PLb-qrt1jdBmw4F5fFiuo54TA_BL7SN3db）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLb-qrt1jdBmw4F5fFiuo54TA_BL7SN3db；保留上次的 15 支"
+  ]
 }
