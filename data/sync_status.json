@@ -1,7 +1,7 @@
 {
   "_說明": "由 scripts/check_sync.py 每天自動產生，請勿手動編輯。網站頁尾「最後同步」讀這個檔。",
-  "checkedAt": "2026-12-14T15:16:03+08:00",
-  "ok": false,
+  "checkedAt": "2026-12-15T21:32:20+08:00",
+  "ok": true,
   "articles": {
     "ok": true,
     "vocus": 121,
@@ -354,14 +354,9 @@
     "problems": []
   },
   "youtube": {
-    "ok": false,
-    "updated": "2026-12-14 15:16",
+    "ok": true,
+    "updated": "2026-12-15 21:32",
     "playlists": 5,
-    "errors": [
-      "Vicky 專訪影片（PLJUkqYg4ZDUE）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLJUkqYg4ZDUE；保留上次的 2 支",
-      "《鑑賢思齊》– iPAS應用大現場（PLb-qrt1jdBmx81sk5YXYsIRo-YK6Vn2vx）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLb-qrt1jdBmx81sk5YXYsIRo-YK6Vn2vx；保留上次的 15 支",
-      "AI 應用交流分享會（PLb-qrt1jdBmwVdzX33Af17oitqQsMoNJY）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLb-qrt1jdBmwVdzX33Af17oitqQsMoNJY；保留上次的 13 支",
-      "AI 學習（PLb-qrt1jdBmw4F5fFiuo54TA_BL7SN3db）抓取失敗：503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLb-qrt1jdBmw4F5fFiuo54TA_BL7SN3db；保留上次的 15 支"
-    ]
+    "errors": []
   }
 }
